@@ -2,6 +2,8 @@
 <html lang="ko">
 
 <head>
+    <meta charset="UTF-8">
+    <title>MockTrade</title>
     <style>
      h1 {
         color: rgb(250, 250, 250);
@@ -182,6 +184,38 @@
     </tr>
 </table>
 
+<form method="post">
+    <label for="buysell">주문유형</label>
+    <select id="buysell" name="buysell" required>
+        <option value="buy">매수</option>
+        <option value="sell">매도</option>
+    </select>
+
+    <label for="items">종목</label>
+    <select id="items" name="items" required>
+        <option value="NovaChip">NovaChip</option>
+        <option value="CoreSilicon">CoreSilicon</option>
+        <option value="QuantumSemi">QuantumSemi</option>
+        <option value="khaTech">khaTech</option>
+        <option value="ShieldNet">ShieldNet</option>
+        <option value="ZeroTrust Labs">ZeroTrust Labs</option>
+        <option value="RoboDynamics">RoboDynamics</option>
+        <option value="MotionTech">MotionTech</option>
+        <option value="NexBot">NexBot</option>
+        <option value="BioNova">BioNova</option>
+        <option value="GeneCore">GeneCore</option>
+        <option value="VitaLab">VitaLab</option>
+    </select>
+
+    <span>현재 가격: </span>
+    <span id="current_price">50,000원</span>
+
+    <label for="quantity">주문 수량</label>
+    <input type="number" id="quantity" name="stock_quantity" step="1" min="1" required placeholder="주문수량 입력">
+
+    <button type="submit">주문</button>
+
+</form>
 
 </body>
 </html>
