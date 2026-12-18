@@ -4,218 +4,182 @@
 <head>
     <meta charset="UTF-8">
     <title>MockTrade</title>
-    <style>
-     h1 {
-        color: rgb(250, 250, 250);
-    }
-
-    h2 {
-        color: rgb(252, 252, 252);
-    }
-
-    h3 {
-        color: rgb(252, 250, 250);
-    }
-        body {
-        font-family: Arial, sans-serif;
-        background-color: #051e42;
-        padding: 30px;
-    }
-
-    table {
-        width: 100%;
-        border-collapse: collapse;
-        background-color: white;
-    }
-
-    th, td {
-        padding: 12px;
-        border: 1px solid #dddddd;
-    }
-
-    header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    }
-
-    nav {
-        display: flex;
-        gap: 20px;
-    }
-
-    nav a {
-        color: white;
-        text-decoration: none;
-    }
-
-    form {
-        color: white;
-    }
-</style>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="C:\Users\hyeon\psh\Mock-trading-web\frontend\style.css">
 </head>
 
 <body>
-<header>
-    <h1>MockTrade</h1>
+    <header>
+        <h1>MockTrade</h1>
 
-    <nav>
-        <a href="index.html">거래소</a>
-        <a href="portfolio.html">내 자산</a>
-        <a href="login.html">로그인</a>
-    </nav>
-</header>
+        <nav>
+            <a href="index.html">거래소</a>
+            <a href="portfolio.html">내 자산</a>
+            <a href="login.html">로그인</a>
+        </nav>
+    </header>
 
-<hr>
-<h2>주식 거래소</h2>
+    <hr>
+    <h2>주식 거래소</h2>
+    <main class="main-container">
+        <div class="stock-box">
+            <form method="get">
+                <label for="search">종목검색:</label>
+                <input type="text" id="search" name="keyword" placeholder="종목명을 입력하세요">
+                <button type="submit">검색</button>
+            </form>
 
-<form method="get">
-    <label for="search">종목검색:</label>
-    <input type="text" id="search" name="keyword" placeholder="종목명을 입력하세요">
-    <button type="submit">검색</button>
-</form>
+            <h3>반도체</h3>
+            <table border="1">
+                <tr>
+                    <th>종목명</th>
+                    <th>현재가</th>
+                    <th>등락률</th>
+                </tr>
 
-<h3>반도체</h3>
-<table border="1">
-    <tr>
-        <th>종목명</th>
-        <th>현재가</th>
-        <th>등락률</th>
-    </tr>
+                <tr>
+                    <td>NovaChip</td>
+                    <td>50,000원</td>
+                    <td>+1.2%</td>
+                </tr>    
+                
+                <tr>
+                    <td>CoreSilicon</td>
+                    <td>3,000원</td>
+                    <td>+30%</td>
+                </tr>    
+                
+                <tr>
+                    <td>QuantumSemi</td>
+                    <td>100,000원</td>
+                    <td>-0.5%</td>
+                </tr>
+            </table>
 
-    <tr>
-        <td>NovaChip</td>
-        <td>50,000원</td>
-        <td>+1.2%</td>
-    </tr>    
+            <h3>보안</h3>
+            <table border="1">
+                <tr>
+                    <th>종목명</th>
+                    <th>현재가</th>
+                    <th>등락률</th>
+                </tr>
+
+                <tr>
+                    <td>khaTech</td>
+                    <td>75,000원</td>
+                    <td>+5.0%</td>
+                </tr>    
+                
+                <tr>
+                    <td>ShieldNet</td>
+                    <td>15,000원</td>
+                    <td>+7.0%</td>
+                </tr>    
+                
+                <tr>
+                    <td>ZeroTrust Labs</td>
+                    <td>20,000원</td>
+                    <td>-6.5%</td>
+                </tr>
+            </table>
+
+            <h3>로봇</h3>
+            <table border="1">
+                <tr>
+                    <th>종목명</th>
+                    <th>현재가</th>
+                    <th>등락률</th>
+                </tr>
+
+                <tr>
+                    <td>RoboDynamics</td>
+                    <td>700원</td>
+                    <td>+19%</td>
+                </tr>
+
+                <tr>    
+                    <td>MotionTech</td>
+                    <td>81,000원</td>
+                    <td>-2.3%</td>
+                </tr>
+
+                <tr>
+                    <td>NexBot</td>
+                    <td>32,000원</td>
+                    <td>+0.0%</td>
+                </tr>
+
+            </table>
+
+            <h3>바이오</h3>
+            <table border="1">
+                <tr>
+                    <th>종목명</th>
+                    <th>현재가</th>
+                    <th>등락률</th>
+                </tr>
+
+                <tr>
+                    <td>BioNova</td>
+                    <td>12,000원</td>
+                    <td>-4.0%</td>
+                </tr>    
+                
+                <tr>
+                    <td>GeneCore</td>
+                    <td>23,000원</td>
+                    <td>+4.0%</td>
+                </tr>    
+                
+                <tr>
+                    <td>VitaLab</td>
+                    <td>44,000원</td>
+                    <td>-4.4%</td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="order-box">
+
+            <form method="post">
+                <label for="buysell">주문유형</label>
+                <select id="buysell" name="buysell" required>
+                    <option value="buy">매수</option>
+                    <option value="sell">매도</option>
+                </select>
+
+                <label for="items">종목</label>
+                <select id="items" name="items" required>
+                    <option value="NovaChip">NovaChip</option>
+                    <option value="CoreSilicon">CoreSilicon</option>
+                    <option value="QuantumSemi">QuantumSemi</option>
+                    <option value="khaTech">khaTech</option>
+                    <option value="ShieldNet">ShieldNet</option>
+                    <option value="ZeroTrust Labs">ZeroTrust Labs</option>
+                    <option value="RoboDynamics">RoboDynamics</option>
+                    <option value="MotionTech">MotionTech</option>
+                    <option value="NexBot">NexBot</option>
+                    <option value="BioNova">BioNova</option>
+                    <option value="GeneCore">GeneCore</option>
+                    <option value="VitaLab">VitaLab</option>
+                </select>
+
+                <span>현재 가격: </span>
+                <span id="current_price">50,000원</span>
+
+                <label for="quantity">주문 수량</label>
+                <input type="number" id="quantity" name="stock_quantity" step="1" min="1" required placeholder="주문수량 입력">
+
+                <button type="submit">주문</button>
+
+            </form>
+        </div>
+
+    </main>
     
-    <tr>
-        <td>CoreSilicon</td>
-        <td>3,000원</td>
-        <td>+30%</td>
-    </tr>    
-    
-    <tr>
-        <td>QuantumSemi</td>
-        <td>100,000원</td>
-        <td>-0.5%</td>
-    </tr>
-</table>
-
-<h3>보안</h3>
-<table border="1">
-    <tr>
-        <th>종목명</th>
-        <th>현재가</th>
-        <th>등락률</th>
-    </tr>
-
-    <tr>
-        <td>khaTech</td>
-        <td>75,000원</td>
-        <td>+5.0%</td>
-    </tr>    
-    
-    <tr>
-        <td>ShieldNet</td>
-        <td>15,000원</td>
-        <td>+7.0%</td>
-    </tr>    
-    
-    <tr>
-        <td>ZeroTrust Labs</td>
-        <td>20,000원</td>
-        <td>-6.5%</td>
-    </tr>
-</table>
-
-<h3>로봇</h3>
-<table border="1">
-    <tr>
-        <th>종목명</th>
-        <th>현재가</th>
-        <th>등락률</th>
-    </tr>
-
-    <tr>
-        <td>RoboDynamics</td>
-        <td>700원</td>
-        <td>+19%</td>
-    </tr>
-
-    <tr>    
-        <td>MotionTech</td>
-        <td>81,000원</td>
-        <td>-2.3%</td>
-    </tr>
-
-    <tr>
-        <td>NexBot</td>
-        <td>32,000원</td>
-        <td>+0.0%</td>
-    </tr>
-
-</table>
-
-<h3>바이오</h3>
-<table border="1">
-    <tr>
-        <th>종목명</th>
-        <th>현재가</th>
-        <th>등락률</th>
-    </tr>
-
-    <tr>
-        <td>BioNova</td>
-        <td>12,000원</td>
-        <td>-4.0%</td>
-    </tr>    
-    
-    <tr>
-        <td>GeneCore</td>
-        <td>23,000원</td>
-        <td>+4.0%</td>
-    </tr>    
-    
-    <tr>
-        <td>VitaLab</td>
-        <td>44,000원</td>
-        <td>-4.4%</td>
-    </tr>
-</table>
-
-<form method="post">
-    <label for="buysell">주문유형</label>
-    <select id="buysell" name="buysell" required>
-        <option value="buy">매수</option>
-        <option value="sell">매도</option>
-    </select>
-
-    <label for="items">종목</label>
-    <select id="items" name="items" required>
-        <option value="NovaChip">NovaChip</option>
-        <option value="CoreSilicon">CoreSilicon</option>
-        <option value="QuantumSemi">QuantumSemi</option>
-        <option value="khaTech">khaTech</option>
-        <option value="ShieldNet">ShieldNet</option>
-        <option value="ZeroTrust Labs">ZeroTrust Labs</option>
-        <option value="RoboDynamics">RoboDynamics</option>
-        <option value="MotionTech">MotionTech</option>
-        <option value="NexBot">NexBot</option>
-        <option value="BioNova">BioNova</option>
-        <option value="GeneCore">GeneCore</option>
-        <option value="VitaLab">VitaLab</option>
-    </select>
-
-    <span>현재 가격: </span>
-    <span id="current_price">50,000원</span>
-
-    <label for="quantity">주문 수량</label>
-    <input type="number" id="quantity" name="stock_quantity" step="1" min="1" required placeholder="주문수량 입력">
-
-    <button type="submit">주문</button>
-
-</form>
+    <div class="history-box">
+        <h2>거래 내역</h2>
+    </div>
 
 </body>
 </html>
