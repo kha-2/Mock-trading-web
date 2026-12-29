@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <title>MockTrade</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="C:\Users\hyeon\psh\Mock-trading-web\frontend\style.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
 </head>
 
 <body>
@@ -13,9 +13,9 @@
         <h1>MockTrade</h1>
 
         <nav>
-            <a href="index.html">거래소</a>
+            <a href="{{url_for('home')}}">거래소</a>
             <a href="portfolio.html">내 자산</a>
-            <a href="login.html">로그인</a>
+            <a href="{{ url_for('login_page')}}">로그인</a>
         </nav>
     </header>
 
